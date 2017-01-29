@@ -1,7 +1,9 @@
 # Core experience
 
 I like the name "mytake.org".  Users write articles, which will be called "takes".  I think it fits the tone, and mytake.org is available on godaddy for $1,000.  It's a lot, but we could get it.  There's an inactive GitHub user, not sure if we can get their name or not, but it's not a deal breaker if we can't.
+
 The homepage will basically be the https://medium.com/ homepage.  A series of takes, curated to match and disagree with the user's preferences.  Our CTA for "What's your take?" should probably be a lot louder than it is on Medium.
+
 The editing experience should be just like Medium, except that when you add an element (e.g. video), you can only add from our curated Foundation of videos.
 
 # Foundation experience
