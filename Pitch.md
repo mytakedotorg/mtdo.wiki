@@ -16,11 +16,11 @@ How can we take friends in life who disagree in politics, and help them build tr
 
 The first thing we need to establish is a "foundation" of shared facts – press conferences, debates, interviews, speeches, the raw text of laws.  It is critical that the facts in this "foundation" are indisputably accurate and unbiased.  When in doubt, leave it out.
 
-## ...woven by an author into an engaging story...
+## ...woven by an engaged citizen into a compelling narrative...
 
 The primary ways that engaged citizens publish their views are tweet storms and facebook walls of text, with a few power users using Medium to do longer-form articles.  Twitter is too short to capture the complexity of the issues we face, Facebook makes it impossible to support a statement with multiple video sources, and Medium's focus on text is less engaging than something based more on video.  mytake.org allows authors to write a few sentences of text, then a short video clip, then a few sentences, then another video clip, etc.
 
-## ...which the reader can easily verify for themselves.
+## ...which a casual reader can easily verify for themselves.
 
 On our site, authors can only post links to urls within the established foundation of shared facts.  By having a radically transparent and conservative foundation of facts, we can earn readers' trust that the citations they see are accurate.  Because the foundation of facts will contain only complete sources, no cuts, the reader will always be able to see for themselves whether a quote or fact was cherry-picked or taken out of context.
 
