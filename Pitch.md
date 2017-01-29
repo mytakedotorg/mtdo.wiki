@@ -16,7 +16,7 @@ How can we take friends in life who disagree in politics, and help them build tr
 
 The first thing we need to establish is a "foundation" of shared facts – press conferences, debates, interviews, speeches, the raw text of laws.  It is critical that the facts in this "foundation" are indisputably accurate and unbiased.  When in doubt, leave it out.
 
-## ...woven into an engaging story by an author...
+## ...woven by an author into an engaging story...
 
 The primary ways that engaged citizens publish their views are tweet storms and facebook walls of text, with a few power users using Medium to do longer-form articles.  Twitter is too short to capture the complexity of the issues we face, Facebook makes it impossible to support a statement with multiple video sources, and Medium's focus on text is less engaging than something based more on video.  mytake.org allows authors to write a few sentences of text, then a short video clip, then a few sentences, then another video clip, etc.
 
