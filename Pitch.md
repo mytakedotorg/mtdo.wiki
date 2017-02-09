@@ -1,10 +1,29 @@
+# Executive Summary
+
+We are completely unable to have a conversation across the political aisle, because we can't agree on any of the ground realities.  There are lots of organizations trying to mediate this by bringing "better" or "unbiased" facts, but we are all, on both sides of the aisle, convinced that the other side is lying, and confirmation bias is a powerful force.
+
+
+Rather than tackling polarization head on, we'd like to try reframing the problem.  There are still a few facts that we agree on - the text of the constitution, the full unedited presidential debates going back to Carter, maybe a few other things.  We want to make a Medium clone in which the only items you can link to are these undisputed, unbiased facts.  A couple sentences, a clip from a debate, a couple sentences, a chunk of the constitution.  The final artifact that an author would produce is essentially a tweetstorm / facebook essay, but with more evidence.  There are opportunities in the design of the editor to help the author find evidence - snazzy timelines, browse speeches by person, etc.  Put some undisputed truths in front of the author, and let them focus on just thinking.
+
+If we are able to build an engaging authoring experience, then we also have an opportunity to build an engaging reading experience in which all of the content is based on evidence that the reader trusts.
+
 # The problem
 
-My parents and I have been trying to communicate about politics.  To them, Politifact and the New York Times are untrustworthy.  To me, Fox News and Breitbart are untrustworthy.  We are completely unable to have a conversation about politics, because we can't agree on any of the ground realities.
+![The difference between a fact and a Fact.](https://github.com/nedtwigg/mytake/blob/master/_imgs/bias_overlap.png?raw=true)
 
-The only foundation we've been able to build upon is uncut video and the raw text of published laws.  Hopefully someday we'll be able to rebuild confidence in surveys and statistics, but for now nothing is convincing but your own two eyes.
+There will always be disagreement about "What should we do next?"  But as partisans have tried to build the case for why theirs is the path forward, we have reached a point where we disagree even about the physical reality of our present moment.  There are lots of facts, but very few Facts.
 
-Political commentary, especially left-wing comedy shows, have always used the technique of splicing video clips to expose hypocrisy or to highlight a key moment, but these are unconvincing to people who disagree with the show's point of view.  We all know how easy it is to take something out of context.
+One of the few Facts we do have is that the common ground between the parties is too small.  Traditionally we've built our foundation of Facts with mainstream journalism, but there is no mainstream anymore - it has cleaved into two mainstreams.
+
+One approach to referee these two mainstreams is to inject Facts from a "neutral zone" - an organization will claim that it is not red or blue, and so its facts should be Facts - Politifact, Grasswire, etc.  Another approach is to mix the red and blue facts up (e.g. mix partisan facebook feeds), and hope that we lose track of our beliefs and muddle our way into agreement.
+
+Attempts to mediate the Fact zone have not be effective thus far.  And why would they be?  The diagram at the top is a lie.  Our psychological reality right now is this:
+
+![My facts are better than yours, and we don't agree on anything.](https://github.com/nedtwigg/mytake/blob/master/_imgs/no_overlap.png?raw=true)
+
+Even if you remove the color from a fact by delivering it to me in a jumbled newsfeed or a "neutral" arbiter, confirmation bias dooms me to quickly decide whether it is a Fact or a fact based on whether it is mine or theirs.  And because my apriori has such a tiny overlap, I can also infer the color of the fact right away.  At this point, it is impossible for any evidence introduced by "the media" to become a Fact - they are all doomed to be facts.
+
+***
 
 The most persuasive thing is a story told by a person you trust on that topic.  If you have the same taste as me in beer but not in politics, then I'll take your beer recommendations but ignore your political recommendations.
 
