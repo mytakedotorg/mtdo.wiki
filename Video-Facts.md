@@ -19,6 +19,17 @@ https://www.youtube.com/watch?v=Y65ZgehoCDQ [Obama addresses Congress: 2/21/09]
 
 ### Presidential Debates
 
+All debates, including transcripts: http://www.debates.org/index.php?page=debate-videos
+
+All videos, synced to transcripts, 1988 forward: http://www.c-spanvideo.org/topic/PresidentialDebates
+
+Before that it's just Youtube
+
+**1976 Jimmy Carter v Gerald Ford**
+Sep 23: https://www.youtube.com/watch?v=qAqIKybNO38
+Oct 6: https://www.youtube.com/watch?v=TjHjU0Eu26Y
+Oct 22: https://www.youtube.com/watch?v=CipT04S0bVE
+
 ### Presidential Primary Speeches
 
 ### Presidential Candidate Campaign Rallies
