@@ -25,10 +25,10 @@ All videos, synced to transcripts, 1988 forward: http://www.c-spanvideo.org/topi
 
 Before that it's just Youtube
 
-**1976 Jimmy Carter v Gerald Ford**
-https://www.youtube.com/watch?v=qAqIKybNO38 [Sep 23]
-https://www.youtube.com/watch?v=TjHjU0Eu26Y [Oct 6]
-https://www.youtube.com/watch?v=CipT04S0bVE [Oct 22]
+- **1976 Jimmy Carter v Gerald Ford**
+- [Sep 23](https://www.youtube.com/watch?v=qAqIKybNO38)
+- [Oct 6](https://www.youtube.com/watch?v=TjHjU0Eu26Y)
+- [Oct 22](https://www.youtube.com/watch?v=CipT04S0bVE)
 
 ### Presidential Primary Speeches
 
