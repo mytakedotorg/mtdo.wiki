@@ -12,6 +12,8 @@ https://www.youtube.com/watch?v=2SWjIPwm954 [Bill Clinton 1993]
 https://www.youtube.com/watch?v=Tu33kA83Rfo [Bill Clinton 1997]
 
 ### Presidential Speeches
+https://www.youtube.com/watch?v=bCiYE7BESSM [Trump addresses Congress, highlights 2/28/2017]
+https://www.c-span.org/video/?424147-1/president-trump-addresses-joint-session-congress [Trump addresses Congress, full 2/28/2017]
 https://www.youtube.com/watch?v=qEsqC-kl8EE [Trump National Prayer Breakfast 2/2/17]
 https://www.youtube.com/watch?v=Y65ZgehoCDQ [Obama addresses Congress: 2/21/09]
 
