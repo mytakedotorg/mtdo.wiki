@@ -53,12 +53,12 @@ Before that it's just Youtube
 |Oct 7  | https://www.youtube.com/watch?v=OGvBFQQPRXs | ReaganFoundation | Notes |
 |Oct 21 | https://www.youtube.com/watch?v=EF73k5-Hiqg | ReaganFoundation | Notes |
 |**1988**|   |         | **George H.W. Bush** v Michael Dukakis |
-|Oct 7  | https://www.youtube.com/watch?v=PbSzCpUyLPc | theSuperMetroid | Notes |
+|Sep 25 | https://www.youtube.com/watch?v=PbSzCpUyLPc | theSuperMetroid | Notes |
 |Oct 13 | https://www.youtube.com/watch?v=OGpROh7Ia10 | theSuperMetroid | Notes |
 |**1992**|   |         | **Bill Clinton** v George H.W. Bush and Ross Perot |
-|Oct ?  | https://www.youtube.com/watch?v=XD_cXN9O9ds | sept11vids      | Notes |
-|Oct ?  | https://www.youtube.com/watch?v=m6sUGKAm2YQ | sept11vids      | Notes |
-|Oct ?  | https://www.youtube.com/watch?v=jCGtHqIwKek | sept11vids      | Notes |
+|Oct 11 | https://www.youtube.com/watch?v=XD_cXN9O9ds | sept11vids      | Notes |
+|Oct 15 | https://www.youtube.com/watch?v=m6sUGKAm2YQ | sept11vids      | Notes |
+|Oct 19 | https://www.youtube.com/watch?v=jCGtHqIwKek | sept11vids      | Notes |
 |**1996**|   |         | **Bill Clinton** v Bob Dole |
 |Oct 6  | https://www.youtube.com/watch?v=lZhyS5OtPto | Josh Burdick      | Standard  |
 |Oct 16 | https://www.youtube.com/watch?v=I1fcJjdvLn4 | Josh Burdick      | Town hall |
@@ -67,7 +67,7 @@ Before that it's just Youtube
 |Oct 11 | https://www.youtube.com/watch?v=zBXoItXHLTM | Josh Burdick      | Seated at a table |
 |Oct 17 | https://www.youtube.com/watch?v=qCIHimWyFb4 | Josh Burdick      | Town hall |
 |**2004**|   |         | **George W. Bush** v John Kerry |
-|Oct 4  | https://www.youtube.com/watch?v=1kW8_Qqff38 | Josh Burdick      | Behind a podium  |
+|Sep 30 | https://www.youtube.com/watch?v=1kW8_Qqff38 | Josh Burdick      | Behind a podium  |
 |Oct 8  | https://www.youtube.com/watch?v=21fXfTmv-aQ | Josh Burdick      | Town hall |
 |Oct 13 | https://www.youtube.com/watch?v=QcNLfajsA_M | Josh Burdick      | Behind a podium |
 |**2008**|   |         | **Barack Obama** v John McCain |
@@ -79,9 +79,9 @@ Before that it's just Youtube
 |Oct 16 | https://www.youtube.com/watch?v=QEpCrcMF5Ps | New York Times | Town hall       |
 |Oct 22 | https://www.youtube.com/watch?v=tecohezcA78 | New York Times | Behind a desk   |
 |**2016**|   |         | **Donald Trump** v Hillary Clinton |
-|Oct 3  | https://www.youtube.com/watch?v=ZEHPrYUcoi0 | Trump TV Network | Behind a podium |
-|Oct 16 | https://www.youtube.com/watch?v=OyDSCKYz5sA | Trump TV Network | Town hall       |
-|Oct 22 | https://www.youtube.com/watch?v=VLdmEDOAA4A | Trump TV Network | Behind a desk   |
+|Sep 26 | https://www.youtube.com/watch?v=ZEHPrYUcoi0 | Trump TV Network | Behind a podium |
+|Oct 9  | https://www.youtube.com/watch?v=OyDSCKYz5sA | Trump TV Network | Town hall       |
+|Oct 16 | https://www.youtube.com/watch?v=VLdmEDOAA4A | Trump TV Network | Behind a desk   |
 
 ### Presidential Primary Speeches
 
