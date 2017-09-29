@@ -68,7 +68,7 @@ In order to accomplish our goal, we must be verifiably neutral.  We must never a
 
 ## Open finance
 
-Every transaction we make will be public.  We will initially be funded by donations, and eventually plan to become advertising-supported.  To help ensure that the people working on our site are in-tune with the broader American public, we will pay only one salary rate – the US median income ($55,775 in 2015). All financial documents, including bank statements, will be publicly accessible.
+Every transaction we make will be public.  We will initially be funded by donations, and eventually plan to become advertising-supported.  All financial documents, including bank statements, will be publicly accessible.
 
 ## Open source
 
