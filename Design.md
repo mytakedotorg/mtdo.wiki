@@ -37,8 +37,6 @@ mytake.org is a radically transparent website for citizens to speak their mind w
 
 Our only goal is to build a place where we can have civil disagreements based in reality.  How can you trust us?  You don't, just see for yourself:
 
-- You can see the full source code for this site, and all the discussions which created it \[right here\](Github link).
-- We publish every financial transaction we've ever made \[here\].
-    + Everyone who works on this site makes the US median wage of $56,755
-    + We got started with donations from X and Y, but we hope to become financially independent and self-sustaining by selling merchandise and possibly light advertising.  We're a non-profit which will only pay the US median wage, so we'll only run as many ads as we need to keep the lights on.
+- You can see the full source code for this site, and all the discussions which created it [right here](https://github.com/mytake/mytake/).
+- We publish every financial transaction we've ever made [here](https://docs.google.com/spreadsheets/d/1l1IErsVZNlaVKsZQSubGEaidIp_5z3hQGInchDWn39A/edit?usp=sharing).
 - Think we need a bigger foundation?  Want to help us make the site better?  Talk about how mytake.org should work over at discuss.mytake.org
