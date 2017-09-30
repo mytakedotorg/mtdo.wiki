@@ -79,9 +79,9 @@ Before that it's just Youtube
 |Oct 16 | https://www.youtube.com/watch?v=QEpCrcMF5Ps | New York Times | Town hall       |
 |Oct 22 | https://www.youtube.com/watch?v=tecohezcA78 | New York Times | Behind a desk   |
 |**2016**| **Donald Trump** v Hillary Clinton |         |  |
-|Sep 26 | https://www.youtube.com/watch?v=ZEHPrYUcoi0 | Trump TV Network | Behind a podium |
-|Oct 9  | https://www.youtube.com/watch?v=OyDSCKYz5sA | Trump TV Network | Town hall       |
-|Oct 16 | https://www.youtube.com/watch?v=VLdmEDOAA4A | Trump TV Network | Behind a desk   |
+|Sep 26 | https://www.youtube.com/watch?v=NscjkqaJ8wI | 2016 US Presidential Debates | Behind a podium |
+|Oct 9  | https://www.youtube.com/watch?v=qkk1lrLQl9Q | 2016 US Presidential Debates | Town hall       |
+|Oct 16 | https://www.youtube.com/watch?v=fT0spjjJOK8 | 2016 US Presidential Debates | Behind a desk   |
 
 ### Presidential Primary Speeches
 
