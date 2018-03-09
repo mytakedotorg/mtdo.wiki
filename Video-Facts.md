@@ -67,7 +67,7 @@ Before that it's just Youtube
 |Oct 11 | https://www.youtube.com/watch?v=zBXoItXHLTM | Josh Burdick      | Seated at a table |
 |Oct 17 | https://www.youtube.com/watch?v=qCIHimWyFb4 | Josh Burdick      | Town hall |
 |**2004**| **George W. Bush** v John Kerry |         |  |
-|Sep 30 | https://www.youtube.com/watch?v=1kW8_Qqff38 | Josh Burdick      | Behind a podium  |
+|Sep 30 | https://www.youtube.com/watch?v=3aNfcxjZkRg | Politics 101      | Behind a podium  |
 |Oct 8  | https://www.youtube.com/watch?v=21fXfTmv-aQ | Josh Burdick      | Town hall |
 |Oct 13 | https://www.youtube.com/watch?v=QcNLfajsA_M | Josh Burdick      | Behind a podium |
 |**2008**| **Barack Obama** v John McCain |         |  |
